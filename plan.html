@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- Makes the page fit phone screens -->
+  <!-- allows for the page to fit phone screens -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Plan Your Trip | Explore Europe</title>
   <!-- Link to the shared CSS file -->
@@ -29,7 +29,7 @@
       </div>
     </section>
 
-    <!-- The form: calculate() runs every time something is typed -->
+    <!--  calculate() runs every time something is typed -->
     <section class="content">
       <form id="plan-form" oninput="calculate()">
 
@@ -46,11 +46,11 @@
           <input type="date" id="return">
 
           <label for="travellers">Number of travellers</label>
-          <!-- min="1" means at least one traveller -->
+          <!-- min= "1" means at least one traveller -->
           <input type="number" id="travellers" min="1" value="1">
         </fieldset>
 
-        <!-- 3. Transport: the visitor chooses one -->
+        <!-- 3.the visitor chooses one mode of transport -->
         <fieldset>
           <legend>Transport</legend>
           <label><input type="radio" name="transport" value="Flight" checked> Flight</label>
@@ -59,7 +59,7 @@
           <label><input type="radio" name="transport" value="Bus"> Bus</label>
         </fieldset>
 
-        <!-- 4. Budget calculator (cost for the whole group) -->
+        <!-- 4. Budget calculator  -->
         <fieldset>
           <legend>Budget (€ for the whole group)</legend>
           <label for="accommodation">Accommodation cost</label>
@@ -104,7 +104,7 @@
         <tbody>
           <tr>
             <td>Accommodation</td>
-            <td>Hotels, hostels, apartments</td>
+            <td>Hotels, airbnb, apartments, hostels</td>
             <td>Book early and compare prices.</td>
           </tr>
           <tr>
@@ -127,7 +127,7 @@
     </section>
   </main>
 
-  <!-- Footer with links same on every page -->
+  <!-- Footer with links for every page. same on every page -->
   <footer>
     <p>Plan your trip | Europe travel guide</p>
     <a href="index.html">Home</a>
@@ -136,7 +136,7 @@
     <a href="tips.html">Travel tips</a>
   </footer>
 
-  <!-- Link to the JavaScript file at the end so the page loads first) -->
+  <!-- Link to the JavaScript file at the end so the page) -->
   <script src="js/plan.js"></script>
 </body>
 </html>
